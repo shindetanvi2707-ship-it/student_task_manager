@@ -432,7 +432,7 @@ def attendance():
 @app.route('/attendance_report')
 def attendance_report():
 
-#check user login
+    #check user login
     if 'user_id' not in session:
 
         return redirect('/login')
@@ -463,7 +463,7 @@ def attendance_report():
 
         ORDER BY attendance.attendance_id DESC
 
-        """
+    """
     # rub query
     cursor.execute(query)
 
@@ -483,7 +483,7 @@ def attendance_report():
 @app.route('/add_task', methods=['GET','POST'])
 def add_task():
 
-#check user login
+    #check user login
     if 'user_id' not in session:
 
         return redirect('/login')
@@ -542,7 +542,7 @@ def add_task():
 @app.route('/tasks')
 def tasks():
 
-#check user login
+    #check user login
     if 'user_id' not in session:
 
         return redirect('/login')
@@ -577,7 +577,7 @@ def tasks():
 @app.route('/assign_task', methods=['GET','POST'])
 def assign_task():
 
-#check user login
+    #check user login
     if 'user_id' not in session:
 
         return redirect('/login')
@@ -663,7 +663,7 @@ def assign_task():
 def student_tasks():
 
 
-#check user login
+    #check user login
     if 'user_id' not in session:
 
         return redirect('/login')
@@ -724,7 +724,7 @@ def student_tasks():
 @app.route('/attendance_summary')
 def attendance_summary():
 
-#check user login
+    #check user login
     if 'user_id' not in session:
 
         return redirect('/login')
@@ -771,7 +771,7 @@ def attendance_summary():
         GROUP BY attendance_date
 
         ORDER BY attendance_date DESC
-"""
+    """
 
     #run query
     cursor.execute(query)
@@ -792,7 +792,7 @@ def attendance_summary():
 @app.route('/performance_report')
 def performance_report():
 
-#check user login
+    #check user login
     if 'user_id' not in session:
 
         return redirect('/login')
